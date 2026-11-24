@@ -1,0 +1,22 @@
+[project]
+name = "marcel-tools"
+version = "0.1.0"
+description = "A suite of MLOps tools including cicd-auto and eval-auto."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "typer",
+    "rich",
+    "requests",
+]
+
+[project.scripts]
+cicd-auto = "cicd_auto.main:app"
+eval-auto = "eval_auto.main:app"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["cicd_auto", "eval_auto"]

@@ -2,6 +2,6 @@
 __pycache__/
 *.pyc
 .env
-*.log
-coverage.xml
-.pytest_cache/
+dist/
+build/
+*.egg-info/
